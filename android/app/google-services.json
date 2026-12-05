@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311903116720",
+    "project_id": "ambulance-pulse",
+    "storage_bucket": "ambulance-pulse.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311903116720:android:7412d35daef4cd7d9d8a75",
+        "android_client_info": {
+          "package_name": "com.example.ambulance_pulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMW2tlADsSELoePyGFpqpx0WC_tG69gxM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

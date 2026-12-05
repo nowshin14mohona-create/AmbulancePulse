@@ -1,4 +1,4 @@
-name: ambulance_pulse
+﻿name: ambulance_pulse
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -35,6 +35,19 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   http: ^1.6.0
+  flutter_secure_storage: ^11.2.0
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  socket_io_client: ^3.1.6
+  image_picker: ^1.2.4
+  graphql_flutter: ^5.3.0
+  google_maps_flutter: ^2.19.0
+  video_player: ^2.14.1
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  url_launcher: ^6.3.3
+  youtube_player_flutter: ^10.0.2
+  tflite_flutter: ^0.12.1
 
 dev_dependencies:
   flutter_test:
@@ -58,6 +71,8 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
+  assets:
+    - assets/models/hospital_model.tflite
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
@@ -88,3 +103,4 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+

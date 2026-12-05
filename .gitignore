@@ -46,3 +46,18 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Ambulance Pulse security
+**/.env
+**/.env.*
+**/serviceAccountKey.json
+**/node_modules/
+
+# Local backups - never commit
+**/*backup*
+**/*before*
+**/server copy.js
+backup_before_final_fix/
+
+# Temporary files
+build_error.txt
