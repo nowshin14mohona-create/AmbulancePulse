@@ -1,6 +1,5 @@
 # Miscellaneous
 *.class
-*.log
 *.pyc
 *.swp
 .DS_Store
@@ -61,3 +60,5 @@ backup_before_final_fix/
 
 # Temporary files
 build_error.txt
+
+

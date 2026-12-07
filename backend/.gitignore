@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+serviceAccountKey.json
+*.log
+*.backup*
+*backup*
+*before*
+server copy.js
+output/
+dist/

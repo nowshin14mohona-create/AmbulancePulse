@@ -1,0 +1,20 @@
+ .gitignore                                     |   15 [32m+[m
+ .postman/resources.yaml                        |    9 [32m+[m
+ android/app/build.gradle.kts                   |    3 [32m+[m
+ android/app/google-services.json               |   29 [32m+[m
+ android/app/src/main/AndroidManifest.xml       |    7 [32m+[m[31m-[m
+ android/settings.gradle.kts                    |    3 [32m+[m
+ assets/models/hospital_model.tflite            |  Bin [31m0[m -> [32m2060[m bytes
+ firebase.json                                  |    1 [32m+[m
+ lib/firebase_options.dart                      |   88 [32m+[m
+ lib/main.dart                                  | 5137 [32m++++++++++++++++++++++[m[31m--[m
+ linux/flutter/generated_plugin_registrant.cc   |   12 [32m+[m
+ linux/flutter/generated_plugins.cmake          |    5 [32m+[m
+ macos/Flutter/GeneratedPluginRegistrant.swift  |   16 [32m+[m
+ postman/globals/workspace.globals.yaml         |    2 [32m+[m
+ pubspec.lock                                   | 1054 [32m++++[m[31m-[m
+ pubspec.yaml                                   |   18 [32m+[m[31m-[m
+ test/widget_test.dart                          |   25 [32m+[m[31m-[m
+ windows/flutter/generated_plugin_registrant.cc |   18 [32m+[m
+ windows/flutter/generated_plugins.cmake        |    8 [32m+[m
+ 19 files changed, 6016 insertions(+), 434 deletions(-)
